@@ -2,7 +2,7 @@
 
 > **本仓库所有硬件已制作出实物并正常运行。** 
 
-自制的 3D 打印机开源项目，包含整机三维建模、主板与电机驱动电路设计、配套的 Klipper、Marlin 固件、CAD 结构件等。
+自制的 3D 打印机开源项目，包含整机三维建模、主板与电机驱动电路设计、配套的 Klipper、Marlin 固件、CAD 结构件等。相应教程视频已经更新完结。
 
 - 可观看一分钟介绍短片：https://b23.tv/UroBLIZ
 
@@ -25,7 +25,7 @@
   https://b23.tv/Fq90FVm
 
 - 软件配置讲解 `Klipper` `Marlin` `参数配置`  
-  [等待更新](https://b23.tv/33FJtVf)
+  https://b23.tv/33FJtVf
 
 - B站用户名 **0xC0FFEE_ZY**（抖音同名）
 
@@ -50,5 +50,5 @@
 <div align="right">
 &emsp;&emsp;作者：0xC0FFEE_ZY<br>
 创建日期：2026.09.20<br>
-更新日期：2026.11.06
+更新日期：2026.11.28
 </div>
